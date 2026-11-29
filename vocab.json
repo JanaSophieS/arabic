@@ -295,6 +295,10 @@
     {
       "start": 1178,
       "date": "2026-11-26"
+    },
+    {
+      "start": 1196,
+      "date": "2026-11-29"
     }
   ],
   "words": [
@@ -7953,6 +7957,88 @@
       "tr": "min wa-ra",
       "en": "Because of; according to",
       "cat": "expressions"
+    },
+    {
+      "ar": "سْكَربينة",
+      "tr": "skar-bi-ne",
+      "en": "Shoe (women's, heeled)",
+      "cat": "things",
+      "pl": "سْكَربينات",
+      "pltr": "skar-bi-nat"
+    },
+    {
+      "ar": "كِمّ",
+      "tr": "kimm",
+      "en": "Sleeve",
+      "cat": "things",
+      "pl": "أَكمام",
+      "pltr": "ak-mam"
+    },
+    {
+      "ar": "كَعب",
+      "tr": "ka3b",
+      "en": "Heel",
+      "cat": "things",
+      "pl": "كْعاب",
+      "pltr": "k3ab"
+    },
+    {
+      "ar": "قِصاص",
+      "tr": "2i-sas",
+      "en": "Punishment",
+      "cat": "society"
+    },
+    {
+      "ar": "قاصَص / يقاصِص",
+      "tr": "2a-sas / y-2a-sis",
+      "en": "To punish",
+      "cat": "verbs"
+    },
+    {
+      "ar": "صَيدَلي / صَيدَلِيّة",
+      "tr": "say-da-li / say-da-liy-ye",
+      "en": "Pharmacist (m./f.)",
+      "cat": "jobs",
+      "pl": "صَيادِلة",
+      "pltr": "sa-ya-di-le"
+    },
+    {
+      "ar": "قاعِدة",
+      "tr": "2a-3i-de",
+      "en": "Rule",
+      "cat": "ideas",
+      "pl": "قَواعِد",
+      "pltr": "2a-wa-3id"
+    },
+    {
+      "ar": "أَفلَس / يِفلِس",
+      "tr": "af-las / yif-lis",
+      "en": "To go bankrupt",
+      "cat": "verbs"
+    },
+    {
+      "ar": "مَعاش",
+      "tr": "ma-3ash",
+      "en": "Salary",
+      "cat": "work",
+      "pl": "مَعاشات",
+      "pltr": "ma-3a-shat"
+    },
+    {
+      "ar": "مَصري / مَصرِيّة",
+      "tr": "mas-ri / mas-riy-ye",
+      "en": "Egyptian (m./f.)",
+      "cat": "people",
+      "pl": "مَصاروة",
+      "pltr": "ma-sar-we"
+    },
+    {
+      "ar": "وَضع",
+      "tr": "wad3",
+      "en": "Situation",
+      "cat": "ideas",
+      "pl": "أَوضاع",
+      "pltr": "aw-da3"
     }
   ]
 }
