@@ -299,6 +299,10 @@
     {
       "start": 1196,
       "date": "2026-11-29"
+    },
+    {
+      "start": 1207,
+      "date": "2026-12-01"
     }
   ],
   "words": [
@@ -1486,7 +1490,9 @@
       "ar": "شَجَرة",
       "tr": "sha-ja-ra",
       "en": "Tree",
-      "cat": "nature"
+      "cat": "nature",
+      "pl": "شَجَر",
+      "pltr": "sha-jar"
     },
     {
       "ar": "أَشجار",
@@ -1950,7 +1956,9 @@
       "ar": "ثَوب",
       "tr": "thawb",
       "en": "Dress / Garment",
-      "cat": "things"
+      "cat": "things",
+      "pl": "أَثواب",
+      "pltr": "ath-wab"
     },
     {
       "ar": "مُراجَعة",
@@ -1962,7 +1970,9 @@
       "ar": "عُرس",
       "tr": "3urs",
       "en": "Wedding",
-      "cat": "society"
+      "cat": "society",
+      "pl": "أَعراس",
+      "pltr": "a3-ras"
     },
     {
       "ar": "شاهِد / شاهِدة",
@@ -2022,7 +2032,9 @@
       "ar": "لَون",
       "tr": "lawn",
       "en": "Color",
-      "cat": "things"
+      "cat": "things",
+      "pl": "أَلوان",
+      "pltr": "al-wan"
     },
     {
       "ar": "صَوب",
@@ -2944,7 +2956,9 @@
       "ar": "مَنطَقة",
       "tr": "man-ta-2a",
       "en": "Area",
-      "cat": "places"
+      "cat": "places",
+      "pl": "مَناطِق",
+      "pltr": "ma-na-ti2"
     },
     {
       "ar": "حَيّ",
@@ -4710,7 +4724,9 @@
       "ar": "أَلف",
       "tr": "alf",
       "en": "One thousand",
-      "cat": "numbers"
+      "cat": "numbers",
+      "pl": "آلاف",
+      "pltr": "a-laf"
     },
     {
       "ar": "تَحت",
@@ -8039,6 +8055,302 @@
       "cat": "ideas",
       "pl": "أَوضاع",
       "pltr": "aw-da3"
+    },
+    {
+      "ar": "فِلَسطين",
+      "tr": "fi-las-tin",
+      "en": "Palestine",
+      "cat": "location"
+    },
+    {
+      "ar": "فِلَسطيني / فِلَسطينِيّة",
+      "tr": "fi-las-ti-ni / fi-las-ti-niy-ye",
+      "en": "Palestinian (m./f.)",
+      "cat": "people",
+      "pl": "فِلَسطينِيّين",
+      "pltr": "fi-las-ti-niy-yin"
+    },
+    {
+      "ar": "القُدس",
+      "tr": "el-2uds",
+      "en": "Jerusalem",
+      "cat": "location"
+    },
+    {
+      "ar": "المَسجِد الأَقصى",
+      "tr": "el-mas-jid el-a2-sa",
+      "en": "Al-Aqsa Mosque",
+      "cat": "places"
+    },
+    {
+      "ar": "قُبّة الصَّخرة",
+      "tr": "2ub-bet es-sakh-ra",
+      "en": "Dome of the Rock",
+      "cat": "places"
+    },
+    {
+      "ar": "كَنيسة القِيامة",
+      "tr": "ka-ni-set el-2i-ya-me",
+      "en": "Church of the Holy Sepulchre",
+      "cat": "places"
+    },
+    {
+      "ar": "كَنيسة المَهد",
+      "tr": "ka-ni-set el-mahd",
+      "en": "Church of the Nativity",
+      "cat": "places"
+    },
+    {
+      "ar": "الحَرَم الإبراهيمي",
+      "tr": "el-ha-ram el-ib-ra-hi-mi",
+      "en": "Ibrahimi Mosque (Hebron)",
+      "cat": "places"
+    },
+    {
+      "ar": "مَسجِد",
+      "tr": "mas-jid",
+      "en": "Mosque",
+      "cat": "places",
+      "pl": "مَساجِد",
+      "pltr": "ma-sa-jid"
+    },
+    {
+      "ar": "كَنيسة",
+      "tr": "ka-ni-se",
+      "en": "Church",
+      "cat": "places",
+      "pl": "كَنايِس",
+      "pltr": "ka-na-yis"
+    },
+    {
+      "ar": "كَنعاني / كَنعانِيّة",
+      "tr": "ka3-a-ni / ka3-a-niy-ye",
+      "en": "Canaanite",
+      "cat": "society"
+    },
+    {
+      "ar": "حَجَر",
+      "tr": "ha-jar",
+      "en": "Stone",
+      "cat": "nature",
+      "pl": "حْجار",
+      "pltr": "hjar"
+    },
+    {
+      "ar": "حِكاية",
+      "tr": "hi-ka-ye",
+      "en": "Tale, story",
+      "cat": "study",
+      "pl": "حِكايات",
+      "pltr": "hi-ka-yat"
+    },
+    {
+      "ar": "بَحر",
+      "tr": "bahr",
+      "en": "Sea",
+      "cat": "nature",
+      "pl": "بْحور",
+      "pltr": "bhour"
+    },
+    {
+      "ar": "ميناء",
+      "tr": "mi-na2",
+      "en": "Harbour, port",
+      "cat": "places",
+      "pl": "مَواني",
+      "pltr": "ma-wa-ni"
+    },
+    {
+      "ar": "بَيّارة",
+      "tr": "bay-ya-ra",
+      "en": "(Citrus) orchard",
+      "cat": "nature",
+      "pl": "بَيّارات",
+      "pltr": "bay-ya-rat"
+    },
+    {
+      "ar": "صِناعة",
+      "tr": "si-na-3a",
+      "en": "Industry, craft",
+      "cat": "work",
+      "pl": "صِناعات",
+      "pltr": "si-na-3at"
+    },
+    {
+      "ar": "زُجاج / قِزاز",
+      "tr": "zu-jaj / 2i-zaz",
+      "en": "Glass",
+      "cat": "things"
+    },
+    {
+      "ar": "خَزَف",
+      "tr": "kha-zaf",
+      "en": "Pottery, ceramics",
+      "cat": "things"
+    },
+    {
+      "ar": "نْحاس",
+      "tr": "nhas",
+      "en": "Copper",
+      "cat": "things"
+    },
+    {
+      "ar": "تُراث",
+      "tr": "tu-rath",
+      "en": "Heritage",
+      "cat": "society"
+    },
+    {
+      "ar": "هَوِيّة",
+      "tr": "ha-wiy-ye",
+      "en": "Identity; ID card",
+      "cat": "society",
+      "pl": "هَوِيّات",
+      "pltr": "ha-wiy-yat"
+    },
+    {
+      "ar": "شَعب",
+      "tr": "sha3b",
+      "en": "People, nation",
+      "cat": "society",
+      "pl": "شُعوب",
+      "pltr": "shu-3oub"
+    },
+    {
+      "ar": "طير",
+      "tr": "teir",
+      "en": "Bird",
+      "cat": "nature",
+      "pl": "طْيور",
+      "pltr": "tyour"
+    },
+    {
+      "ar": "وَردة",
+      "tr": "war-de",
+      "en": "Flower, rose",
+      "cat": "nature",
+      "pl": "وْرود",
+      "pltr": "wroud"
+    },
+    {
+      "ar": "دَبكة",
+      "tr": "dab-ke",
+      "en": "Dabke (folk dance)",
+      "cat": "society"
+    },
+    {
+      "ar": "رَقصة",
+      "tr": "ra2-sa",
+      "en": "Dance",
+      "cat": "things",
+      "pl": "رَقصات",
+      "pltr": "ra2-sat"
+    },
+    {
+      "ar": "حِرفة",
+      "tr": "hir-fe",
+      "en": "Craft, trade",
+      "cat": "work",
+      "pl": "حِرَف",
+      "pltr": "hi-raf"
+    },
+    {
+      "ar": "جِذر",
+      "tr": "jizr",
+      "en": "Root",
+      "cat": "nature",
+      "pl": "جْذور",
+      "pltr": "jzour"
+    },
+    {
+      "ar": "زَيتون",
+      "tr": "zei-toun",
+      "en": "Olives",
+      "cat": "food"
+    },
+    {
+      "ar": "العالَم",
+      "tr": "el-3a-lam",
+      "en": "The world",
+      "cat": "location"
+    },
+    {
+      "ar": "كْنافة",
+      "tr": "kna-fe",
+      "en": "Knafeh",
+      "cat": "food"
+    },
+    {
+      "ar": "مَقلوبة",
+      "tr": "ma2-lou-be",
+      "en": "Maqluba (upside-down rice dish)",
+      "cat": "food"
+    },
+    {
+      "ar": "مْسَخَّن",
+      "tr": "m-sakh-khan",
+      "en": "Musakhan (sumac chicken on bread)",
+      "cat": "food"
+    },
+    {
+      "ar": "خِبز الشْراك",
+      "tr": "khibz esh-shrak",
+      "en": "Shrak bread (thin flatbread)",
+      "cat": "food"
+    },
+    {
+      "ar": "مْخَلَّلات",
+      "tr": "m-khal-la-lat",
+      "en": "Pickles",
+      "cat": "food"
+    },
+    {
+      "ar": "طالِع / طالْعة",
+      "tr": "ta-li3 / tal-3a",
+      "en": "Going up, climbing (m./f.)",
+      "cat": "adj"
+    },
+    {
+      "ar": "أَقدَم",
+      "tr": "a2-dam",
+      "en": "Oldest, older",
+      "cat": "adj"
+    },
+    {
+      "ar": "مْسَجَّل / مْسَجَّلة",
+      "tr": "m-saj-jal / m-saj-ja-le",
+      "en": "Registered (m./f.)",
+      "cat": "adj"
+    },
+    {
+      "ar": "رَقَص / يُرقُص",
+      "tr": "ra-2as / yur-2os",
+      "en": "To dance",
+      "cat": "verbs"
+    },
+    {
+      "ar": "شِهِد / يِشهَد عَ",
+      "tr": "shi-hid / yish-had 3a",
+      "en": "To bear witness to, testify",
+      "cat": "verbs"
+    },
+    {
+      "ar": "لَحَدّ اليوم",
+      "tr": "la-hadd el-yom",
+      "en": "Until today",
+      "cat": "time"
+    },
+    {
+      "ar": "جْذور ضارْبة بِالأَرض",
+      "tr": "jzour dar-be bil-ard",
+      "en": "Deep roots in the land",
+      "cat": "expressions"
+    },
+    {
+      "ar": "مِش شي عَ الرَّفّ",
+      "tr": "mish shi 3ar-raff",
+      "en": "Not something left on the shelf (still alive)",
+      "cat": "expressions"
     }
   ]
 }
