@@ -303,6 +303,11 @@
     {
       "start": 1207,
       "date": "2026-12-01"
+    },
+    {
+      "start": 1251,
+      "date": "2026-12-13",
+      "note": "Feriale's sheets"
     }
   ],
   "words": [
@@ -320,7 +325,8 @@
       "en": "Office",
       "cat": "places",
       "pl": "مَكاتِب",
-      "pltr": "ma-ka-tib"
+      "pltr": "ma-ka-tib",
+      "feriale": true
     },
     {
       "ar": "فُرن",
@@ -376,7 +382,8 @@
       "en": "School",
       "cat": "places",
       "pl": "مَدارِس",
-      "pltr": "ma-da-ris"
+      "pltr": "ma-da-ris",
+      "feriale": true
     },
     {
       "ar": "صَيدَلية",
@@ -384,7 +391,8 @@
       "en": "Pharmacy",
       "cat": "places",
       "pl": "صَيدَليات",
-      "pltr": "say-da-liy-yat"
+      "pltr": "say-da-liy-yat",
+      "feriale": true
     },
     {
       "ar": "بيت",
@@ -638,7 +646,8 @@
       "en": "Plate / Dish",
       "cat": "shopping",
       "pl": "صُحون",
-      "pltr": "su-houn"
+      "pltr": "su-houn",
+      "feriale": true
     },
     {
       "ar": "فاتورة / حِساب",
@@ -706,7 +715,8 @@
       "ar": "شوب / حَرّ",
       "tr": "shoob / harr",
       "en": "Hot",
-      "cat": "weather"
+      "cat": "weather",
+      "feriale": true
     },
     {
       "ar": "بارِد",
@@ -724,7 +734,8 @@
       "ar": "مَطَر / شِتي",
       "tr": "ma-tar / shi-ti",
       "en": "Rain / Rainy",
-      "cat": "weather"
+      "cat": "weather",
+      "feriale": true
     },
     {
       "ar": "شَمس / مَشمَس",
@@ -956,7 +967,8 @@
       "ar": "عيلة / أهل",
       "tr": "3ay-le / a-hel",
       "en": "Family",
-      "cat": "family"
+      "cat": "family",
+      "feriale": true
     },
     {
       "ar": "رَاح / يروح",
@@ -1010,13 +1022,15 @@
       "ar": "حَضَر",
       "tr": "ha-dar",
       "en": "To attend / watch",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "سَمِع",
       "tr": "sa-mi3",
       "en": "To hear / listen",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "اشتَغَل",
@@ -1040,7 +1054,8 @@
       "ar": "اشتَرى",
       "tr": "ish-ta-ra",
       "en": "To buy",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "حَبّ",
@@ -1052,7 +1067,8 @@
       "ar": "قَدِر",
       "tr": "qa-dir",
       "en": "Can",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "طَبَخ",
@@ -1112,7 +1128,8 @@
       "ar": "مَشهور",
       "tr": "mash-hour",
       "en": "Famous, well-known (= مَعروف)",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "كَبير",
@@ -1130,13 +1147,15 @@
       "ar": "طَويل",
       "tr": "ta-wil",
       "en": "Tall / Long",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "قَصير",
       "tr": "qa-sir",
       "en": "Short",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "غالي / غالْية",
@@ -1156,7 +1175,8 @@
       "en": "New (m./f.)",
       "cat": "adj",
       "pl": "جْداد",
-      "pltr": "jdad"
+      "pltr": "jdad",
+      "feriale": true
     },
     {
       "ar": "قَديم",
@@ -1216,7 +1236,8 @@
       "ar": "نَضيف",
       "tr": "na-dif",
       "en": "Clean",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "سَريع",
@@ -1252,7 +1273,8 @@
       "ar": "أَطوَل",
       "tr": "at-wal",
       "en": "Taller / Longer",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "أَغلى",
@@ -1294,7 +1316,8 @@
       "ar": "حَليب",
       "tr": "ha-lib",
       "en": "Milk",
-      "cat": "food"
+      "cat": "food",
+      "feriale": true
     },
     {
       "ar": "أَبيَض / بَيضا",
@@ -1302,13 +1325,15 @@
       "en": "White (m./f.)",
       "cat": "adj",
       "pl": "بيض",
-      "pltr": "bid"
+      "pltr": "bid",
+      "feriale": true
     },
     {
       "ar": "خَطَرَة",
       "tr": "kha-ta-ra",
       "en": "Dangerous",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "جِدّاً",
@@ -1320,31 +1345,38 @@
       "ar": "قَريب",
       "tr": "qa-rib",
       "en": "Near / Relative",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "أَقرَب",
       "tr": "aq-rab",
       "en": "Closer / Nearest",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "وَظيفة",
       "tr": "wa-dhi-fe",
       "en": "Job",
-      "cat": "work"
+      "cat": "work",
+      "feriale": true
     },
     {
       "ar": "زَميل",
       "tr": "za-mil",
       "en": "Colleague",
-      "cat": "work"
+      "cat": "work",
+      "feriale": true,
+      "pl": "زُمَلا",
+      "pltr": "zu-ma-la"
     },
     {
       "ar": "مَهارات",
       "tr": "ma-ha-rat",
       "en": "Skills",
-      "cat": "work"
+      "cat": "work",
+      "feriale": true
     },
     {
       "ar": "شَرِكة",
@@ -1352,7 +1384,8 @@
       "en": "Company",
       "cat": "work",
       "pl": "شَرِكات",
-      "pltr": "sha-ri-kat"
+      "pltr": "sha-ri-kat",
+      "feriale": true
     },
     {
       "ar": "خِبرة",
@@ -1360,31 +1393,36 @@
       "en": "Experience",
       "cat": "work",
       "pl": "خِبرات",
-      "pltr": "khib-rat"
+      "pltr": "khib-rat",
+      "feriale": true
     },
     {
       "ar": "مِهنة",
       "tr": "mih-ne",
       "en": "Profession",
-      "cat": "work"
+      "cat": "work",
+      "feriale": true
     },
     {
       "ar": "مَصرَف",
       "tr": "mas-raf",
       "en": "Bank",
-      "cat": "work"
+      "cat": "work",
+      "feriale": true
     },
     {
       "ar": "مَعمَل",
       "tr": "ma3-mal",
       "en": "Factory",
-      "cat": "work"
+      "cat": "work",
+      "feriale": true
     },
     {
       "ar": "إِحتِياجات",
       "tr": "ih-ti-ya-jat",
       "en": "Needs",
-      "cat": "work"
+      "cat": "work",
+      "feriale": true
     },
     {
       "ar": "مُقابَلة",
@@ -1392,7 +1430,8 @@
       "en": "Interview",
       "cat": "work",
       "pl": "مُقابَلات",
-      "pltr": "mu-qa-ba-lat"
+      "pltr": "mu-qa-ba-lat",
+      "feriale": true
     },
     {
       "ar": "طَبلِية",
@@ -1400,31 +1439,36 @@
       "en": "Cutting board",
       "cat": "kitchen",
       "pl": "طَبليات",
-      "pltr": "tab-li-yat"
+      "pltr": "tab-li-yat",
+      "feriale": true
     },
     {
       "ar": "بَقدونِس",
       "tr": "baq-dou-nis",
       "en": "Parsley",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "بَصَل",
       "tr": "ba-sal",
       "en": "Onion",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "تَقطيع",
       "tr": "taq-tii3",
       "en": "Cutting / Chopping",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "بُرغُل",
       "tr": "bur-ghul",
       "en": "Bulgur",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "يَغسِل",
@@ -1436,7 +1480,8 @@
       "ar": "يُصَفّي",
       "tr": "yu-saf-fi",
       "en": "To drain / strain",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "مِصفاية",
@@ -1444,19 +1489,22 @@
       "en": "Strainer / Colander",
       "cat": "kitchen",
       "pl": "مَصافي",
-      "pltr": "ma-sa-fi"
+      "pltr": "ma-sa-fi",
+      "feriale": true
     },
     {
       "ar": "يَعصُر",
       "tr": "ya3-sur",
       "en": "To squeeze",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "حامِض",
       "tr": "ha-mid",
       "en": "Sour / Lemon",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "عَصّارة",
@@ -1464,7 +1512,8 @@
       "en": "Juicer",
       "cat": "kitchen",
       "pl": "عَصّارات",
-      "pltr": "3as-sa-rat"
+      "pltr": "3as-sa-rat",
+      "feriale": true
     },
     {
       "ar": "زَرافة",
@@ -1472,19 +1521,22 @@
       "en": "Giraffe",
       "cat": "nature",
       "pl": "زَرافات",
-      "pltr": "za-ra-fat"
+      "pltr": "za-ra-fat",
+      "feriale": true
     },
     {
       "ar": "غابة",
       "tr": "gha-be",
       "en": "Forest",
-      "cat": "nature"
+      "cat": "nature",
+      "feriale": true
     },
     {
       "ar": "أَرْز",
       "tr": "arz",
       "en": "Cedar",
-      "cat": "nature"
+      "cat": "nature",
+      "feriale": true
     },
     {
       "ar": "شَجَرة",
@@ -1492,13 +1544,15 @@
       "en": "Tree",
       "cat": "nature",
       "pl": "شَجَر",
-      "pltr": "sha-jar"
+      "pltr": "sha-jar",
+      "feriale": true
     },
     {
       "ar": "أَشجار",
       "tr": "ash-jar",
       "en": "Trees",
-      "cat": "nature"
+      "cat": "nature",
+      "feriale": true
     },
     {
       "ar": "بَحْث",
@@ -1506,61 +1560,71 @@
       "en": "Research",
       "cat": "study",
       "pl": "أَبحاث",
-      "pltr": "ab-hath"
+      "pltr": "ab-hath",
+      "feriale": true
     },
     {
       "ar": "لُغة",
       "tr": "lugh-a",
       "en": "Language",
-      "cat": "study"
+      "cat": "study",
+      "feriale": true
     },
     {
       "ar": "أَلعاب",
       "tr": "al-3ab",
       "en": "Games",
-      "cat": "things"
+      "cat": "things",
+      "feriale": true
     },
     {
       "ar": "فَوائِد عِلمِيّة",
       "tr": "fa-wa-id 3il-miy-ye",
       "en": "Scientific benefits",
-      "cat": "study"
+      "cat": "study",
+      "feriale": true
     },
     {
       "ar": "تَوجيه",
       "tr": "taw-jih",
       "en": "Guidance",
-      "cat": "study"
+      "cat": "study",
+      "feriale": true
     },
     {
       "ar": "تَحَفُّظي",
       "tr": "ta-haf-fu-zi",
       "en": "My reservation",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "طاوِلة زَهْر",
       "tr": "ta-wi-let zahr",
       "en": "Backgammon",
-      "cat": "things"
+      "cat": "things",
+      "feriale": true
     },
     {
       "ar": "سُرعة",
       "tr": "sur-3a",
       "en": "Speed",
-      "cat": "ideas"
+      "cat": "ideas",
+      "feriale": true
     },
     {
       "ar": "حادِثة",
       "tr": "ha-di-the",
       "en": "Accident",
-      "cat": "ideas"
+      "cat": "ideas",
+      "feriale": true
     },
     {
       "ar": "عايشين",
       "tr": "3ay-shin",
       "en": "Living",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "مَرفوضة",
@@ -1572,7 +1636,8 @@
       "ar": "بِسِت نِشهُر",
       "tr": "bi-sit nish-hur",
       "en": "In six months",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "ناكِرة",
@@ -1584,25 +1649,29 @@
       "ar": "شَعْر",
       "tr": "sha3r",
       "en": "Hair",
-      "cat": "body"
+      "cat": "body",
+      "feriale": true
     },
     {
       "ar": "مَشَّطْت",
       "tr": "mash-shat",
       "en": "I brushed / combed",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "قالولي",
       "tr": "qa-lou-li",
       "en": "They told me",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "صَفحة",
       "tr": "saf-ha",
       "en": "Page",
-      "cat": "study"
+      "cat": "study",
+      "feriale": true
     },
     {
       "ar": "أَنا",
@@ -1662,7 +1731,8 @@
       "ar": "نَهار",
       "tr": "nha-r",
       "en": "Day / Daytime",
-      "cat": "time"
+      "cat": "time",
+      "feriale": true
     },
     {
       "ar": "ضُهر",
@@ -1686,7 +1756,8 @@
       "ar": "لَيل",
       "tr": "layl",
       "en": "Night",
-      "cat": "time"
+      "cat": "time",
+      "feriale": true
     },
     {
       "ar": "مَرحَبا",
@@ -1740,7 +1811,8 @@
       "ar": "رَكَض / يركُض",
       "tr": "ra-kad / yr-kod",
       "en": "To run",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "نَطّ / يْنِطّ",
@@ -1758,25 +1830,29 @@
       "ar": "نِسي / يِنسى",
       "tr": "ni-si / yin-sa",
       "en": "To forget",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "تِذَكَّر / يِتذَكَّر",
       "tr": "tzak-kar / yit-zak-kar",
       "en": "To remember",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "حِفِظ / يِحفَظ",
       "tr": "hi-fiz / yih-faz",
       "en": "To memorize",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "فَرَم / يفرم",
       "tr": "fa-ram / yef-rom",
       "en": "To chop / mince",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "فَتَح / يفتَح",
@@ -1794,13 +1870,15 @@
       "ar": "تَبّولة",
       "tr": "tab-bou-le",
       "en": "Tabbouleh",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "مُكَوِّنات",
       "tr": "mu-kaw-wi-nat",
       "en": "Ingredients",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "باقة",
@@ -1808,25 +1886,29 @@
       "en": "Bunch / Bouquet",
       "cat": "kitchen",
       "pl": "باقات",
-      "pltr": "ba-qat"
+      "pltr": "ba-qat",
+      "feriale": true
     },
     {
       "ar": "نَعنَع",
       "tr": "na3-na3",
       "en": "Mint",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "بَصَلة",
       "tr": "ba-sa-le",
       "en": "An onion (single)",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "راسين بَندورة",
       "tr": "ra-sayn ban-dou-ra",
       "en": "Two tomatoes",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "مِلعَقة",
@@ -1834,43 +1916,50 @@
       "en": "Spoon",
       "cat": "kitchen",
       "pl": "مَلاعِق",
-      "pltr": "ma-la-2i2"
+      "pltr": "ma-la-2i2",
+      "feriale": true
     },
     {
       "ar": "مِلح",
       "tr": "milh",
       "en": "Salt",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "زَيت زَيتون",
       "tr": "zayt zay-toun",
       "en": "Olive oil",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "يُنَقّي",
       "tr": "yu-naq-qi",
       "en": "To clean / pick over (produce)",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "يِنشَف",
       "tr": "yin-shaf",
       "en": "To dry / drain",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "يِنقَع",
       "tr": "yin-qa3",
       "en": "To soak",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "يزيد",
       "tr": "y-zid",
       "en": "To add / increase",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "بَهارات",
@@ -1882,7 +1971,8 @@
       "ar": "خَلَط / يِخلُط",
       "tr": "kha-lat / yikh-lot",
       "en": "To mix (something)",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "سِكّين",
@@ -1890,19 +1980,22 @@
       "en": "Knife",
       "cat": "kitchen",
       "pl": "سَكاكين",
-      "pltr": "sa-ka-kin"
+      "pltr": "sa-ka-kin",
+      "feriale": true
     },
     {
       "ar": "لَوح تَقطيع",
       "tr": "lawh taq-tii3",
       "en": "Chopping board",
-      "cat": "kitchen"
+      "cat": "kitchen",
+      "feriale": true
     },
     {
       "ar": "أَرزة",
       "tr": "ar-ze",
       "en": "A cedar (tree)",
-      "cat": "nature"
+      "cat": "nature",
+      "feriale": true
     },
     {
       "ar": "فِعِل",
@@ -1964,7 +2057,8 @@
       "ar": "مُراجَعة",
       "tr": "mu-ra-ja-3a",
       "en": "Review / Revision",
-      "cat": "study"
+      "cat": "study",
+      "feriale": true
     },
     {
       "ar": "عُرس",
@@ -1972,61 +2066,71 @@
       "en": "Wedding",
       "cat": "society",
       "pl": "أَعراس",
-      "pltr": "a3-ras"
+      "pltr": "a3-ras",
+      "feriale": true
     },
     {
       "ar": "شاهِد / شاهِدة",
       "tr": "sha-hid / sha-hde",
       "en": "Witness (m./f.)",
-      "cat": "society"
+      "cat": "society",
+      "feriale": true
     },
     {
       "ar": "زَواج",
       "tr": "za-waj",
       "en": "Marriage",
-      "cat": "society"
+      "cat": "society",
+      "feriale": true
     },
     {
       "ar": "زَواج مَدَني",
       "tr": "za-waj ma-da-ni",
       "en": "Civil marriage",
-      "cat": "society"
+      "cat": "society",
+      "feriale": true
     },
     {
       "ar": "زَواج ديني",
       "tr": "za-waj di-ni",
       "en": "Religious marriage",
-      "cat": "society"
+      "cat": "society",
+      "feriale": true
     },
     {
       "ar": "شِبين / شِبينة",
       "tr": "shbin / shbi-ne",
       "en": "Wedding sponsor / Best man / Maid of honor (m./f.)",
-      "cat": "society"
+      "cat": "society",
+      "feriale": true
     },
     {
       "ar": "مَسيحي",
       "tr": "ma-si-hi",
       "en": "Christian",
-      "cat": "society"
+      "cat": "society",
+      "feriale": true
     },
     {
       "ar": "نِيالَك / نِيالِك",
       "tr": "nya-lak / nya-lik",
       "en": "Lucky you! / Good for you",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "مُحادَثة",
       "tr": "mu-ha-da-the",
       "en": "Conversation",
-      "cat": "study"
+      "cat": "study",
+      "feriale": true
     },
     {
       "ar": "ذِكرة",
       "tr": "dhik-ra",
       "en": "Memory",
-      "cat": "people"
+      "cat": "people",
+      "feriale": true
     },
     {
       "ar": "لَون",
@@ -2034,7 +2138,8 @@
       "en": "Color",
       "cat": "things",
       "pl": "أَلوان",
-      "pltr": "al-wan"
+      "pltr": "al-wan",
+      "feriale": true
     },
     {
       "ar": "صَوب",
@@ -2046,7 +2151,8 @@
       "ar": "نُص",
       "tr": "noss",
       "en": "Half",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "بِطاقة",
@@ -2088,13 +2194,15 @@
       "ar": "ما كِنت بَعرِف",
       "tr": "ma kint ba3-rif",
       "en": "I didn't know",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "ما عِرِفت",
       "tr": "ma 3i-rift",
       "en": "I didn't know / never knew",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "عِيادة",
@@ -2262,7 +2370,8 @@
       "en": "Shot, needle",
       "cat": "health",
       "pl": "إبَر",
-      "pltr": "i-bar"
+      "pltr": "i-bar",
+      "feriale": true
     },
     {
       "ar": "مَصل",
@@ -2280,7 +2389,8 @@
       "ar": "فَحَص",
       "tr": "fa-has / yif-has",
       "en": "to check",
-      "cat": "health"
+      "cat": "health",
+      "feriale": true
     },
     {
       "ar": "صَحّ",
@@ -2404,7 +2514,8 @@
       "en": "Face",
       "cat": "body",
       "pl": "وُجوه",
-      "pltr": "wu-jouh"
+      "pltr": "wu-jouh",
+      "feriale": true
     },
     {
       "ar": "شَعرة",
@@ -2474,7 +2585,8 @@
       "en": "Eyebrow",
       "cat": "body",
       "pl": "حَواجِب",
-      "pltr": "ha-wa-jib"
+      "pltr": "ha-wa-jib",
+      "feriale": true
     },
     {
       "ar": "شَوارِب",
@@ -2588,7 +2700,8 @@
       "en": "Nail",
       "cat": "body",
       "pl": "ضَوافِر",
-      "pltr": "da-wa-fir"
+      "pltr": "da-wa-fir",
+      "feriale": true
     },
     {
       "ar": "صِدِر",
@@ -2686,7 +2799,8 @@
       "en": "Heart",
       "cat": "body",
       "pl": "قُلوب",
-      "pltr": "qu-loub"
+      "pltr": "qu-loub",
+      "feriale": true
     },
     {
       "ar": "رِئِة",
@@ -2702,7 +2816,8 @@
       "en": "Muscle",
       "cat": "body",
       "pl": "عَضَلات",
-      "pltr": "3ad-lat"
+      "pltr": "3ad-lat",
+      "feriale": true
     },
     {
       "ar": "سَيْر",
@@ -2726,7 +2841,8 @@
       "ar": "إشارة سَيْر",
       "tr": "i-sha-ret sayr",
       "en": "Traffic sign",
-      "cat": "traffic"
+      "cat": "traffic",
+      "feriale": true
     },
     {
       "ar": "إتِّجاه السَّيْر",
@@ -2740,7 +2856,8 @@
       "en": "Street",
       "cat": "traffic",
       "pl": "شَوارِع",
-      "pltr": "sha-wa-ri3"
+      "pltr": "sha-wa-ri3",
+      "feriale": true
     },
     {
       "ar": "طَريق",
@@ -2748,7 +2865,8 @@
       "en": "Road",
       "cat": "traffic",
       "pl": "طُرُق",
-      "pltr": "tu-ru2"
+      "pltr": "tu-ru2",
+      "feriale": true
     },
     {
       "ar": "زاروب",
@@ -3038,7 +3156,8 @@
       "en": "Address",
       "cat": "places",
       "pl": "عَناوين",
-      "pltr": "3a-na-win"
+      "pltr": "3a-na-win",
+      "feriale": true
     },
     {
       "ar": "مَمنوع",
@@ -3220,7 +3339,8 @@
       "en": "Refugee",
       "cat": "work",
       "pl": "لاجِئين",
-      "pltr": "la-ji-2in"
+      "pltr": "la-ji-2in",
+      "feriale": true
     },
     {
       "ar": "مُخَيَّم",
@@ -3232,7 +3352,8 @@
       "ar": "مُساعَدة",
       "tr": "mu-sa-3a-de",
       "en": "Help, aid",
-      "cat": "work"
+      "cat": "work",
+      "feriale": true
     },
     {
       "ar": "تَمويل",
@@ -3666,7 +3787,8 @@
       "ar": "تَعَرَّف عَلى",
       "tr": "ta-3ar-raf 3a-la",
       "en": "to meet for the first time",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "طُفولة",
@@ -3746,7 +3868,8 @@
       "en": "Animal",
       "cat": "nature",
       "pl": "حَيَوانات",
-      "pltr": "ha-ya-wa-nat"
+      "pltr": "ha-ya-wa-nat",
+      "feriale": true
     },
     {
       "ar": "حَشَرة",
@@ -3868,7 +3991,8 @@
       "ar": "ضَيِّق",
       "tr": "day-yi2",
       "en": "Narrow, tight",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "بَطيء",
@@ -3903,10 +4027,11 @@
       "cat": "adj"
     },
     {
-      "ar": "مهضوم",
-      "tr": "mah-doum",
-      "en": "Charming, cute",
-      "cat": "adj"
+      "ar": "مَهضوم / مَهضومة",
+      "tr": "mah-doum / mah-dou-me",
+      "en": "Charming, cute (m./f.)",
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "مُريح",
@@ -3962,7 +4087,8 @@
       "en": "Rich (m./f.)",
       "cat": "adj",
       "pl": "أَغنِيا",
-      "pltr": "agh-ni-ya"
+      "pltr": "agh-ni-ya",
+      "feriale": true
     },
     {
       "ar": "سَمين",
@@ -3974,7 +4100,8 @@
       "ar": "قَوي / قَوِيّة",
       "tr": "2a-wi / 2a-wiy-ye",
       "en": "Strong (m./f.)",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "فَقير",
@@ -3994,7 +4121,8 @@
       "ar": "وَسِخ",
       "tr": "wa-sikh",
       "en": "Dirty",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "لَطيف",
@@ -4012,7 +4140,8 @@
       "ar": "لَقى / يلاقي",
       "tr": "la-2a / y-la-2i",
       "en": "To find",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "بَقي / يبقى",
@@ -4024,19 +4153,22 @@
       "ar": "تَرَك / يترك",
       "tr": "ta-rak / yit-rok",
       "en": "To leave (behind), to quit",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "حَطّ / يحُطّ",
       "tr": "hatt / y-hott",
       "en": "To put",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "شال / يشيل",
       "tr": "shal / y-shil",
       "en": "To remove / take away",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "لِزِق / يِلزَق",
@@ -4208,7 +4340,8 @@
       "ar": "وين",
       "tr": "wayn",
       "en": "Where",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "رَفّ",
@@ -4216,7 +4349,8 @@
       "en": "Shelf",
       "cat": "shopping",
       "pl": "رُفوف",
-      "pltr": "ru-fouf"
+      "pltr": "ru-fouf",
+      "feriale": true
     },
     {
       "ar": "سَلّة",
@@ -4224,49 +4358,57 @@
       "en": "Basket",
       "cat": "shopping",
       "pl": "سِلال",
-      "pltr": "si-lal"
+      "pltr": "si-lal",
+      "feriale": true
     },
     {
       "ar": "عَربية",
       "tr": "3a-ra-bi-ye",
       "en": "Cart / Trolley",
-      "cat": "shopping"
+      "cat": "shopping",
+      "feriale": true
     },
     {
       "ar": "لائِحة",
       "tr": "la-2i-ha",
       "en": "List",
-      "cat": "shopping"
+      "cat": "shopping",
+      "feriale": true
     },
     {
       "ar": "مَعجون أَسنان",
       "tr": "ma3-joun as-nan",
       "en": "Toothpaste",
-      "cat": "shopping"
+      "cat": "shopping",
+      "feriale": true
     },
     {
       "ar": "فُرشاية أَسنان",
       "tr": "fur-sha-ye as-nan",
       "en": "Toothbrush",
-      "cat": "shopping"
+      "cat": "shopping",
+      "feriale": true
     },
     {
       "ar": "كريم",
       "tr": "ki-rim",
       "en": "Cream",
-      "cat": "things"
+      "cat": "things",
+      "feriale": true
     },
     {
       "ar": "جِسم",
       "tr": "jism",
       "en": "Body",
-      "cat": "body"
+      "cat": "body",
+      "feriale": true
     },
     {
       "ar": "فَتِّش / يفَتِّش",
       "tr": "fat-tash / y-fat-tish",
       "en": "To search / look for",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "مَغنوج / مَغنوجة",
@@ -4284,7 +4426,8 @@
       "ar": "لازِم",
       "tr": "la-zim",
       "en": "Must / Have to",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "أَلوان",
@@ -4448,127 +4591,148 @@
       "ar": "حيلة",
       "tr": "hi-le",
       "en": "Way / Trick (used for \"anyhow, somehow\")",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "بَعيد",
       "tr": "ba-3id",
       "en": "Far",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "أَبعَد",
       "tr": "ab-3ad",
       "en": "Farther",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "نار",
       "tr": "nar",
       "en": "Fire",
-      "cat": "nature"
+      "cat": "nature",
+      "feriale": true
     },
     {
       "ar": "ذاتُ الشي",
       "tr": "dhat ash-shi",
       "en": "The same thing",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "تَعامَل / يتعامَل",
       "tr": "ta-3a-mal / yi-ta-3a-mal",
       "en": "To deal with / manage",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "وَصَّل / يوَصِّل",
       "tr": "was-sal / y-was-sil",
       "en": "To deliver",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "وِصِل / يوصَل",
       "tr": "wi-sil / yo-sal",
       "en": "To arrive",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "جَرَّب / يجَرِّب",
       "tr": "jar-rab / y-jar-rib",
       "en": "To try",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "ضَبّ / يضُبّ",
       "tr": "dabb / y-dobb",
       "en": "To put away, to pack",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "رَتَّب / يرَتِّب",
       "tr": "rat-tab / y-rat-tib",
       "en": "To arrange / organize / tidy up",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "دِمَشق",
       "tr": "di-mashq",
       "en": "Damascus",
-      "cat": "places"
+      "cat": "places",
+      "feriale": true
     },
     {
       "ar": "قَرَّر / يقَرِّر",
       "tr": "qar-rar / y-qar-rir",
       "en": "To decide",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "لَحال",
       "tr": "la-hal",
       "en": "Alone / By oneself (e.g. لحالا = by herself)",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "رَقم",
       "tr": "ra-qam",
       "en": "Number",
-      "cat": "study"
+      "cat": "study",
+      "feriale": true
     },
     {
       "ar": "زَلَمة",
       "tr": "za-la-me",
       "en": "Guy / Man / Mister",
-      "cat": "people"
+      "cat": "people",
+      "feriale": true
     },
     {
       "ar": "بحبّك",
       "tr": "b-heb-bak / b-heb-bek",
       "en": "I love you",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "عَشَق / يعشُق",
       "tr": "3a-shaq / y-3a-shoq",
       "en": "To adore / love passionately",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "عَبالي",
       "tr": "3ba-li",
       "en": "I feel like / I want to",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "شُعور",
       "tr": "shu-3our",
       "en": "Feeling",
-      "cat": "people"
+      "cat": "people",
+      "feriale": true
     },
     {
       "ar": "فَرَح",
       "tr": "fa-rah",
       "en": "Joy / Happiness",
-      "cat": "people"
+      "cat": "people",
+      "feriale": true
     },
     {
       "ar": "صِفر",
@@ -4580,61 +4744,71 @@
       "ar": "واحِد",
       "tr": "wa-hid",
       "en": "One",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "اِتنين",
       "tr": "it-nayn",
       "en": "Two",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "تَلاتة",
       "tr": "tla-te",
       "en": "Three",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "أَربَعة",
       "tr": "ar-ba-3a",
       "en": "Four",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "خَمسة",
       "tr": "kham-se",
       "en": "Five",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "سِتّة",
       "tr": "sit-te",
       "en": "Six",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "سَبعة",
       "tr": "sab-3a",
       "en": "Seven",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "تَمانية",
       "tr": "ta-ma-nye",
       "en": "Eight",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "تِسعة",
       "tr": "tis-3a",
       "en": "Nine",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "عَشرة",
       "tr": "3ash-ra",
       "en": "Ten",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "حَداشر",
@@ -4856,7 +5030,8 @@
       "en": "Law",
       "cat": "society",
       "pl": "قَوانين",
-      "pltr": "qa-wa-nin"
+      "pltr": "qa-wa-nin",
+      "feriale": true
     },
     {
       "ar": "يِتبَع",
@@ -5004,7 +5179,8 @@
       "ar": "طَلَب / يِطلُب",
       "tr": "ta-lab / yit-lub",
       "en": "To request / apply for",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "رَفَع / يِرفَع",
@@ -5016,7 +5192,8 @@
       "ar": "حَمَل / يِحمِل",
       "tr": "ha-mal / yih-mil",
       "en": "To carry",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "سَمَح / يِسمَح",
@@ -5048,7 +5225,8 @@
       "en": "Red (m./f.)",
       "cat": "adj",
       "pl": "حُمر",
-      "pltr": "humr"
+      "pltr": "humr",
+      "feriale": true
     },
     {
       "ar": "أَصفَر / صُفرا",
@@ -5056,7 +5234,8 @@
       "en": "Yellow (m./f.)",
       "cat": "adj",
       "pl": "صُفر",
-      "pltr": "sufr"
+      "pltr": "sufr",
+      "feriale": true
     },
     {
       "ar": "أَخضَر / خُضرا",
@@ -5064,31 +5243,36 @@
       "en": "Green (m./f.)",
       "cat": "adj",
       "pl": "خُضر",
-      "pltr": "khudr"
+      "pltr": "khudr",
+      "feriale": true
     },
     {
       "ar": "رَمادي / رَمادِيّة",
       "tr": "ra-ma-di / ra-ma-diy-ye",
       "en": "Gray (m./f.)",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "بَنَفسَجي / بَنَفسَجِيّة",
       "tr": "ba-naf-sa-ji / ba-naf-sa-jiy-ye",
       "en": "Purple (m./f.)",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "بُرتُقالي",
       "tr": "bur-tu-2a-li",
       "en": "Orange (color)",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "بُنّي / بُنِّيّة",
       "tr": "bun-ni / bun-niy-ye",
       "en": "Brown (m./f.)",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "أَسوَد / سَودا",
@@ -5096,49 +5280,57 @@
       "en": "Black (m./f.)",
       "cat": "adj",
       "pl": "سود",
-      "pltr": "sud"
+      "pltr": "sud",
+      "feriale": true
     },
     {
       "ar": "كُحلِي",
       "tr": "kuh-li",
       "en": "Navy blue",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "زَهري",
       "tr": "zah-ri",
       "en": "Pink",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "عَسَلي / عَسَلِيّة",
       "tr": "3a-sa-li / 3a-sa-liy-ye",
       "en": "Honey-colored",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "فاتِح",
       "tr": "fa-tih",
       "en": "Light (color)",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "غامِق",
       "tr": "gha-mi2",
       "en": "Dark (color)",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "صَبي",
       "tr": "sa-bi",
       "en": "Boy",
-      "cat": "people"
+      "cat": "people",
+      "feriale": true
     },
     {
       "ar": "واقِف",
       "tr": "wa-2if",
       "en": "Standing",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "شَنطة",
@@ -5146,43 +5338,50 @@
       "en": "Bag",
       "cat": "things",
       "pl": "شُنَط",
-      "pltr": "shu-nat"
+      "pltr": "shu-nat",
+      "feriale": true
     },
     {
       "ar": "رَصيف",
       "tr": "ra-sif",
       "en": "Sidewalk",
-      "cat": "traffic"
+      "cat": "traffic",
+      "feriale": true
     },
     {
       "ar": "زبالة",
       "tr": "zba-le",
       "en": "Trash / Garbage",
-      "cat": "things"
+      "cat": "things",
+      "feriale": true
     },
     {
       "ar": "سايِق",
       "tr": "sa-yi2",
       "en": "Driver",
-      "cat": "jobs"
+      "cat": "jobs",
+      "feriale": true
     },
     {
       "ar": "قَرَّب / يقَرِّب",
       "tr": "2ar-rab / y-2ar-rib",
       "en": "To get closer / approach",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "زَتّ / يزُتّ",
       "tr": "zatt / y-zutt",
       "en": "To throw / toss",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "وَقَّف / يوَقِّف",
       "tr": "waq-qaf / y-waq-qif",
       "en": "To stop / to pick up (off the ground)",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "أَزرَق / زَرقا",
@@ -5190,25 +5389,29 @@
       "en": "Blue (m./f.)",
       "cat": "adj",
       "pl": "زُرق",
-      "pltr": "zur2"
+      "pltr": "zur2",
+      "feriale": true
     },
     {
       "ar": "مَع إنّو",
       "tr": "ma3 in-no",
       "en": "Although, even though",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "كِلّ النَّهار",
       "tr": "kill en-na-har",
       "en": "All day long",
-      "cat": "time"
+      "cat": "time",
+      "feriale": true
     },
     {
       "ar": "عَجقة",
       "tr": "3aj-2a",
       "en": "Crowd, congestion",
-      "cat": "traffic"
+      "cat": "traffic",
+      "feriale": true
     },
     {
       "ar": "بَرغَشة",
@@ -5216,127 +5419,148 @@
       "en": "Mosquito",
       "cat": "nature",
       "pl": "بَرغَش",
-      "pltr": "bar-ghash"
+      "pltr": "bar-ghash",
+      "feriale": true
     },
     {
       "ar": "عَن قَصد",
       "tr": "3an 2asd",
       "en": "On purpose",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "ناطِر",
       "tr": "na-tir",
       "en": "Waiting (for)",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "ماسِك",
       "tr": "ma-sik",
       "en": "Holding",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "طَلَّع / يطَلِّع بـ",
       "tr": "tal-la3 / y-tal-li3 b-",
       "en": "To look at",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "صار / يصير",
       "tr": "sar / y-sir",
       "en": "To become, to happen",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "قَطَع / يِقطَع",
       "tr": "2a-ta3 / yi2-ta3",
       "en": "To cross (a road)",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "إشارة المُشاة",
       "tr": "i-sha-ret el-mu-sha",
       "en": "Pedestrian light",
-      "cat": "traffic"
+      "cat": "traffic",
+      "feriale": true
     },
     {
       "ar": "حَتّى",
       "tr": "hat-ta",
       "en": "So that, until, even",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "بَعدو / بَعدا",
       "tr": "ba3-do / ba3-da",
       "en": "Still (he/she is still…)",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "تالِت / تالْتة",
       "tr": "ta-lit / tal-te",
       "en": "Third (m./f.)",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "أَوَّل / أَوَّلة",
       "tr": "aw-wal / aw-wa-le",
       "en": "First (m./f.)",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "تاني / تانْية",
       "tr": "ta-ni / tan-ye",
       "en": "Second (m./f.)",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "رابِع / رابْعة",
       "tr": "ra-bi3 / rab-3a",
       "en": "Fourth (m./f.)",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "خامِس / خامْسة",
       "tr": "kha-mis / kham-se",
       "en": "Fifth (m./f.)",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "سادِس / سادْسة",
       "tr": "sa-dis / sad-se",
       "en": "Sixth (m./f.)",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "سابِع / سابْعة",
       "tr": "sa-bi3 / sab-3a",
       "en": "Seventh (m./f.)",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "تامِن / تامْنة",
       "tr": "ta-min / tam-ne",
       "en": "Eighth (m./f.)",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "تاسِع / تاسْعة",
       "tr": "ta-si3 / tas-3a",
       "en": "Ninth (m./f.)",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "عاشِر / عاشْرة",
       "tr": "3a-shir / 3ash-ra",
       "en": "Tenth (m./f.)",
-      "cat": "numbers"
+      "cat": "numbers",
+      "feriale": true
     },
     {
       "ar": "سَطر",
       "tr": "satr",
       "en": "Line (of text)",
-      "cat": "study"
+      "cat": "study",
+      "feriale": true
     },
     {
       "ar": "دَوْلة",
@@ -5344,31 +5568,36 @@
       "en": "State, government",
       "cat": "society",
       "pl": "دُوَل",
-      "pltr": "du-wal"
+      "pltr": "du-wal",
+      "feriale": true
     },
     {
       "ar": "مِزاج",
       "tr": "mi-zej",
       "en": "Mood",
-      "cat": "people"
+      "cat": "people",
+      "feriale": true
     },
     {
       "ar": "قِصّة",
       "tr": "2is-sa",
       "en": "Story",
-      "cat": "study"
+      "cat": "study",
+      "feriale": true
     },
     {
       "ar": "أَلَّف / يأَلِّف",
       "tr": "al-laf / y-al-lif",
       "en": "To invent, to compose",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "سَكَت / يِسكُت",
       "tr": "sa-kat / yis-kut",
       "en": "To be quiet, to fall silent",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "الكَهْرَبا",
@@ -5386,73 +5615,85 @@
       "ar": "تْفَرْكَش / يِتْفَرْكَش",
       "tr": "tfar-kash / yit-far-kash",
       "en": "To trip",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "وِقِع / يوقَع",
       "tr": "wi-2i3 / yu-2a3",
       "en": "To fall",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "أَرض",
       "tr": "ard",
       "en": "Ground, floor",
-      "cat": "nature"
+      "cat": "nature",
+      "feriale": true
     },
     {
       "ar": "صَرَخ / يِصرُخ",
       "tr": "sa-rakh / yis-rukh",
       "en": "To shout, to scream",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "خاف عَلى",
       "tr": "khaf 3a-la",
       "en": "To worry about",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "حَكيم",
       "tr": "ha-kim",
       "en": "Doctor (colloquial)",
-      "cat": "health"
+      "cat": "health",
+      "feriale": true
     },
     {
       "ar": "رَفَض / يِرفُض",
       "tr": "ra-fad / yir-fud",
       "en": "To refuse",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "قِبِل / يِقبَل",
       "tr": "2i-bil / yi2-bal",
       "en": "To accept, to agree",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "تَخت",
       "tr": "takht",
       "en": "Bed",
-      "cat": "things"
+      "cat": "things",
+      "feriale": true
     },
     {
       "ar": "سَمّاعة",
       "tr": "sam-ma-3a",
       "en": "Stethoscope",
-      "cat": "health"
+      "cat": "health",
+      "feriale": true
     },
     {
       "ar": "مْرَضْرَض",
       "tr": "mrad-rad",
       "en": "Bruised",
-      "cat": "health"
+      "cat": "health",
+      "feriale": true
     },
     {
       "ar": "آخِر شي",
       "tr": "a-khir shi",
       "en": "In the end, finally",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "أَقَلّ شي / بِالقَليلة",
@@ -5588,7 +5829,8 @@
       "ar": "اِستَأجَر / يِستَأجِر",
       "tr": "sta2-jar / yis-ta2-jir",
       "en": "To rent",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "سَأَل / يِسأَل",
@@ -5748,7 +5990,8 @@
       "en": "University",
       "cat": "study",
       "pl": "جامْعات",
-      "pltr": "jam-3at"
+      "pltr": "jam-3at",
+      "feriale": true
     },
     {
       "ar": "دَوام",
@@ -6044,7 +6287,8 @@
       "en": "Friend, comrade (m./f.)",
       "cat": "people",
       "pl": "رْفقات",
-      "pltr": "rfa2-at"
+      "pltr": "rfa2-at",
+      "feriale": true
     },
     {
       "ar": "مَرّ / يمُرّ بـ / عَ",
@@ -6290,7 +6534,8 @@
       "en": "Wall",
       "cat": "things",
       "pl": "حيطان",
-      "pltr": "hi-tan"
+      "pltr": "hi-tan",
+      "feriale": true
     },
     {
       "ar": "فات / يفوت",
@@ -6652,7 +6897,8 @@
       "en": "Force, strength",
       "cat": "politics",
       "pl": "قُوّات",
-      "pltr": "2uw-wat"
+      "pltr": "2uw-wat",
+      "feriale": true
     },
     {
       "ar": "قَتَل / يِقتُل",
@@ -6776,7 +7022,8 @@
       "en": "Sheet of paper; leaf",
       "cat": "things",
       "pl": "أَوراق",
-      "pltr": "aw-ra2"
+      "pltr": "aw-ra2",
+      "feriale": true
     },
     {
       "ar": "وَثيقة",
@@ -6950,7 +7197,8 @@
       "ar": "بِكي / يِبكي",
       "tr": "bi-ki / yib-ki",
       "en": "To cry",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "غُروب الشَّمس",
@@ -7280,7 +7528,8 @@
       "en": "Episode",
       "cat": "study",
       "pl": "حَلَقات",
-      "pltr": "ha-la-2at"
+      "pltr": "ha-la-2at",
+      "feriale": true
     },
     {
       "ar": "ثَقافة",
@@ -7520,7 +7769,8 @@
       "ar": "قابَل / يقابِل",
       "tr": "2a-bal / y-2a-bil",
       "en": "To meet",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "شَخص",
@@ -7528,7 +7778,8 @@
       "en": "Person",
       "cat": "people",
       "pl": "أَشخاص",
-      "pltr": "ash-khas"
+      "pltr": "ash-khas",
+      "feriale": true
     },
     {
       "ar": "مَعلومة",
@@ -7536,13 +7787,15 @@
       "en": "(A piece of) information",
       "cat": "ideas",
       "pl": "مَعلومات",
-      "pltr": "ma3-lou-mat"
+      "pltr": "ma3-lou-mat",
+      "feriale": true
     },
     {
       "ar": "كَذا",
       "tr": "ka-za",
       "en": "Several, various",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "رِياضة",
@@ -7550,25 +7803,29 @@
       "en": "Sport",
       "cat": "things",
       "pl": "رِياضات",
-      "pltr": "ri-ya-dat"
+      "pltr": "ri-ya-dat",
+      "feriale": true
     },
     {
       "ar": "أَقوى",
       "tr": "a2-wa",
       "en": "Stronger",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "دِغري",
       "tr": "digh-ri",
       "en": "Directly, straight ahead",
-      "cat": "location"
+      "cat": "location",
+      "feriale": true
     },
     {
       "ar": "كُرة المَضرَب",
       "tr": "ku-ret el-mad-rab",
       "en": "Tennis",
-      "cat": "things"
+      "cat": "things",
+      "feriale": true
     },
     {
       "ar": "آلة",
@@ -7576,7 +7833,8 @@
       "en": "Machine",
       "cat": "things",
       "pl": "آلات",
-      "pltr": "a-lat"
+      "pltr": "a-lat",
+      "feriale": true
     },
     {
       "ar": "تَمرين",
@@ -7584,25 +7842,29 @@
       "en": "Exercise",
       "cat": "things",
       "pl": "تَمارين",
-      "pltr": "ta-ma-rin"
+      "pltr": "ta-ma-rin",
+      "feriale": true
     },
     {
       "ar": "بِالنِّسبة لـ",
       "tr": "bin-nis-be la",
       "en": "Regarding, compared to",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "عَلى كِلّ حال",
       "tr": "3a-la kill hal",
       "en": "Anyway, in any case",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "أَجار",
       "tr": "a-jar",
       "en": "Rent",
-      "cat": "things"
+      "cat": "things",
+      "feriale": true
     },
     {
       "ar": "إعلان",
@@ -7610,7 +7872,8 @@
       "en": "Advertisement",
       "cat": "things",
       "pl": "إعلانات",
-      "pltr": "i3-la-nat"
+      "pltr": "i3-la-nat",
+      "feriale": true
     },
     {
       "ar": "شَقّة",
@@ -7618,13 +7881,15 @@
       "en": "Apartment",
       "cat": "places",
       "pl": "شُقَق",
-      "pltr": "shu-2a2"
+      "pltr": "shu-2a2",
+      "feriale": true
     },
     {
       "ar": "الظّاهِر",
       "tr": "ez-za-hir",
       "en": "Apparently",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "مْنَبِّه",
@@ -7660,7 +7925,8 @@
       "ar": "تْمَرَّن / يِتْمَرَّن",
       "tr": "t-mar-ran / yit-mar-ran",
       "en": "To practise, train",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "دايِخ / دايْخة",
@@ -7680,7 +7946,8 @@
       "en": "(TV) series",
       "cat": "things",
       "pl": "مُسَلسَلات",
-      "pltr": "m-sal-sa-lat"
+      "pltr": "m-sal-sa-lat",
+      "feriale": true
     },
     {
       "ar": "مُضحِك",
@@ -7732,7 +7999,8 @@
       "ar": "صَبر",
       "tr": "sabr",
       "en": "Patience",
-      "cat": "people"
+      "cat": "people",
+      "feriale": true
     },
     {
       "ar": "واقِعي / واقِعِيّة",
@@ -7772,7 +8040,8 @@
       "en": "Type, kind",
       "cat": "ideas",
       "pl": "أَنواع",
-      "pltr": "an-wa3"
+      "pltr": "an-wa3",
+      "feriale": true
     },
     {
       "ar": "صادِم",
@@ -7844,25 +8113,29 @@
       "en": "Day",
       "cat": "time",
       "pl": "أَيّام",
-      "pltr": "ay-yam"
+      "pltr": "ay-yam",
+      "feriale": true
     },
     {
       "ar": "كِلّ يوم",
       "tr": "kill yom",
       "en": "Every day",
-      "cat": "time"
+      "cat": "time",
+      "feriale": true
     },
     {
       "ar": "لْيونة",
       "tr": "lyou-ne",
       "en": "Flexibility",
-      "cat": "people"
+      "cat": "people",
+      "feriale": true
     },
     {
       "ar": "إجمالاً",
       "tr": "ij-ma-lan",
       "en": "In principle, overall",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "مُدَرِّب / مُدَرِّبة",
@@ -7870,13 +8143,15 @@
       "en": "Coach, trainer (m./f.)",
       "cat": "jobs",
       "pl": "مُدَرِّبين",
-      "pltr": "m-dar-ri-bin"
+      "pltr": "m-dar-ri-bin",
+      "feriale": true
     },
     {
       "ar": "مْأَلَّف / مْأَلَّفة مِن",
       "tr": "m-al-laf / m-al-la-fe min",
       "en": "Composed of, made up of",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "غُرفة / أوضة",
@@ -7884,7 +8159,8 @@
       "en": "Room",
       "cat": "places",
       "pl": "غُرَف / أُوَض",
-      "pltr": "ghu-raf / u-wad"
+      "pltr": "ghu-raf / u-wad",
+      "feriale": true
     },
     {
       "ar": "ضَوّ",
@@ -7892,25 +8168,29 @@
       "en": "Light",
       "cat": "things",
       "pl": "أَضواء",
-      "pltr": "ad-wa2"
+      "pltr": "ad-wa2",
+      "feriale": true
     },
     {
       "ar": "مْضَوّي / مْضَوّْية",
       "tr": "m-daw-wi / m-daw-ye",
       "en": "Bright, full of light (m./f.)",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "اِعتَبَر / يِعتِبِر",
       "tr": "3-ta-bar / yi3-ti-bir",
       "en": "To consider",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "بْتِعتَبَر غالْية",
       "tr": "b-ti3-ta-bar ghal-ye",
       "en": "It's considered expensive",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "حَجم",
@@ -7918,31 +8198,36 @@
       "en": "Size",
       "cat": "ideas",
       "pl": "أَحجام",
-      "pltr": "ah-jam"
+      "pltr": "ah-jam",
+      "feriale": true
     },
     {
       "ar": "حَجم الشَّقّة",
       "tr": "hajm esh-sha22a",
       "en": "Size of the apartment",
-      "cat": "places"
+      "cat": "places",
+      "feriale": true
     },
     {
       "ar": "مَعروف / مَعروفة",
       "tr": "ma3-rouf / ma3-rou-fe",
       "en": "Famous, known (m./f.)",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "صاحِب الشَّقّة / مالِك",
       "tr": "sa-hib esh-sha22a / ma-lik",
       "en": "Landlord, owner",
-      "cat": "people"
+      "cat": "people",
+      "feriale": true
     },
     {
       "ar": "مَجبور / مَجبورة",
       "tr": "maj-bour / maj-bou-ra",
       "en": "Obliged, forced (m./f.)",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "مُستَأجِر",
@@ -7950,7 +8235,8 @@
       "en": "Tenant",
       "cat": "people",
       "pl": "مُستَأجِرين",
-      "pltr": "mus-ta2-ji-rin"
+      "pltr": "mus-ta2-ji-rin",
+      "feriale": true
     },
     {
       "ar": "مُحاضَرة",
@@ -7958,7 +8244,8 @@
       "en": "Lecture, conference",
       "cat": "study",
       "pl": "مُحاضَرات",
-      "pltr": "mu-ha-da-rat"
+      "pltr": "mu-ha-da-rat",
+      "feriale": true
     },
     {
       "ar": "مُظاهَرة",
@@ -7966,13 +8253,15 @@
       "en": "Demonstration, protest",
       "cat": "politics",
       "pl": "مُظاهَرات",
-      "pltr": "mu-za-ha-rat"
+      "pltr": "mu-za-ha-rat",
+      "feriale": true
     },
     {
       "ar": "مِن وَرا",
       "tr": "min wa-ra",
       "en": "Because of; according to",
-      "cat": "expressions"
+      "cat": "expressions",
+      "feriale": true
     },
     {
       "ar": "سْكَربينة",
@@ -7980,7 +8269,8 @@
       "en": "Shoe (women's, heeled)",
       "cat": "things",
       "pl": "سْكَربينات",
-      "pltr": "skar-bi-nat"
+      "pltr": "skar-bi-nat",
+      "feriale": true
     },
     {
       "ar": "كِمّ",
@@ -7988,7 +8278,8 @@
       "en": "Sleeve",
       "cat": "things",
       "pl": "أَكمام",
-      "pltr": "ak-mam"
+      "pltr": "ak-mam",
+      "feriale": true
     },
     {
       "ar": "كَعب",
@@ -7996,19 +8287,22 @@
       "en": "Heel",
       "cat": "things",
       "pl": "كْعاب",
-      "pltr": "k3ab"
+      "pltr": "k3ab",
+      "feriale": true
     },
     {
       "ar": "قِصاص",
       "tr": "2i-sas",
       "en": "Punishment",
-      "cat": "society"
+      "cat": "society",
+      "feriale": true
     },
     {
       "ar": "قاصَص / يقاصِص",
       "tr": "2a-sas / y-2a-sis",
       "en": "To punish",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "صَيدَلي / صَيدَلِيّة",
@@ -8016,7 +8310,8 @@
       "en": "Pharmacist (m./f.)",
       "cat": "jobs",
       "pl": "صَيادِلة",
-      "pltr": "sa-ya-di-le"
+      "pltr": "sa-ya-di-le",
+      "feriale": true
     },
     {
       "ar": "قاعِدة",
@@ -8024,13 +8319,15 @@
       "en": "Rule",
       "cat": "ideas",
       "pl": "قَواعِد",
-      "pltr": "2a-wa-3id"
+      "pltr": "2a-wa-3id",
+      "feriale": true
     },
     {
       "ar": "أَفلَس / يِفلِس",
       "tr": "af-las / yif-lis",
       "en": "To go bankrupt",
-      "cat": "verbs"
+      "cat": "verbs",
+      "feriale": true
     },
     {
       "ar": "مَعاش",
@@ -8038,7 +8335,8 @@
       "en": "Salary",
       "cat": "work",
       "pl": "مَعاشات",
-      "pltr": "ma-3a-shat"
+      "pltr": "ma-3a-shat",
+      "feriale": true
     },
     {
       "ar": "مَصري / مَصرِيّة",
@@ -8046,7 +8344,8 @@
       "en": "Egyptian (m./f.)",
       "cat": "people",
       "pl": "مَصاروة",
-      "pltr": "ma-sar-we"
+      "pltr": "ma-sar-we",
+      "feriale": true
     },
     {
       "ar": "وَضع",
@@ -8054,7 +8353,8 @@
       "en": "Situation",
       "cat": "ideas",
       "pl": "أَوضاع",
-      "pltr": "aw-da3"
+      "pltr": "aw-da3",
+      "feriale": true
     },
     {
       "ar": "فِلَسطين",
@@ -8068,7 +8368,8 @@
       "en": "Palestinian (m./f.)",
       "cat": "people",
       "pl": "فِلَسطينِيّين",
-      "pltr": "fi-las-ti-niy-yin"
+      "pltr": "fi-las-ti-niy-yin",
+      "feriale": true
     },
     {
       "ar": "القُدس",
@@ -8351,6 +8652,372 @@
       "tr": "mish shi 3ar-raff",
       "en": "Not something left on the shelf (still alive)",
       "cat": "expressions"
+    },
+    {
+      "ar": "نْدِمِت",
+      "tr": "nde-mit",
+      "en": "I regretted",
+      "cat": "verbs",
+      "feriale": true
+    },
+    {
+      "ar": "مْعَوَّد / مْعَوَّدِة",
+      "tr": "m3aw-wad / m3aw-wa-de",
+      "en": "Used to (m./f.)",
+      "cat": "adj",
+      "feriale": true
+    },
+    {
+      "ar": "لَمبة",
+      "tr": "lam-be",
+      "en": "Lamp",
+      "cat": "things",
+      "feriale": true
+    },
+    {
+      "ar": "تْرَيّا",
+      "tr": "tray-ya",
+      "en": "Chandelier",
+      "cat": "things",
+      "feriale": true
+    },
+    {
+      "ar": "بَردان / بَردانِة",
+      "tr": "bar-dan / bar-da-ne",
+      "en": "Cold, feeling cold (m./f.)",
+      "cat": "adj",
+      "feriale": true
+    },
+    {
+      "ar": "سَقف",
+      "tr": "sa2f",
+      "en": "Ceiling",
+      "cat": "things",
+      "feriale": true
+    },
+    {
+      "ar": "مَجموعة",
+      "tr": "maj-mou-3a",
+      "en": "Group, collection",
+      "cat": "ideas",
+      "feriale": true
+    },
+    {
+      "ar": "حَلَق",
+      "tr": "ha-la2",
+      "en": "Earrings",
+      "cat": "things",
+      "feriale": true
+    },
+    {
+      "ar": "عَرَق",
+      "tr": "3a-ra2",
+      "en": "Sweat",
+      "cat": "body",
+      "feriale": true
+    },
+    {
+      "ar": "عِرِق / يِعرَق",
+      "tr": "3i-ri2 / yi3-ra2",
+      "en": "To sweat",
+      "cat": "verbs",
+      "feriale": true
+    },
+    {
+      "ar": "عَ الفاضي",
+      "tr": "3al-fa-di",
+      "en": "For nothing, in vain",
+      "cat": "expressions",
+      "feriale": true
+    },
+    {
+      "ar": "بَردايِة",
+      "tr": "bar-da-ye",
+      "en": "Curtain",
+      "cat": "things",
+      "pl": "بَرادي",
+      "pltr": "ba-ra-di",
+      "feriale": true
+    },
+    {
+      "ar": "شوكة",
+      "tr": "shou-ke",
+      "en": "Fork",
+      "cat": "kitchen",
+      "pl": "شُوَك",
+      "pltr": "shu-wak",
+      "feriale": true
+    },
+    {
+      "ar": "شَرشَف",
+      "tr": "shar-shaf",
+      "en": "Tablecloth",
+      "cat": "kitchen",
+      "pl": "شَراشِف",
+      "pltr": "sha-ra-shif",
+      "feriale": true
+    },
+    {
+      "ar": "فِنجان",
+      "tr": "fin-jen",
+      "en": "Cup (coffee cup)",
+      "cat": "kitchen",
+      "pl": "فَناجين",
+      "pltr": "fa-na-jin",
+      "feriale": true
+    },
+    {
+      "ar": "عَفش",
+      "tr": "3afsh",
+      "en": "Furniture",
+      "cat": "things",
+      "feriale": true
+    },
+    {
+      "ar": "مَنشَفة",
+      "tr": "man-sha-fe",
+      "en": "Towel, napkin",
+      "cat": "things",
+      "feriale": true
+    },
+    {
+      "ar": "خاصّةً",
+      "tr": "khas-sa-tan",
+      "en": "Especially",
+      "cat": "expressions",
+      "feriale": true
+    },
+    {
+      "ar": "مْرايِة",
+      "tr": "mra-ye",
+      "en": "Mirror",
+      "cat": "things",
+      "feriale": true
+    },
+    {
+      "ar": "أَضيَق",
+      "tr": "ad-ya2",
+      "en": "Narrower",
+      "cat": "adj",
+      "feriale": true
+    },
+    {
+      "ar": "أَقصَر",
+      "tr": "a2-sar",
+      "en": "Shorter",
+      "cat": "adj",
+      "feriale": true
+    },
+    {
+      "ar": "بَلَّل / يبَلِّل",
+      "tr": "bal-lal / ybal-lil",
+      "en": "To wet",
+      "cat": "verbs",
+      "feriale": true
+    },
+    {
+      "ar": "قْياس",
+      "tr": "2yas",
+      "en": "Size (clothes)",
+      "cat": "shopping",
+      "feriale": true
+    },
+    {
+      "ar": "نَشَرت تيابي",
+      "tr": "na-shart tya-bi",
+      "en": "I hung out my clothes",
+      "cat": "expressions",
+      "feriale": true
+    },
+    {
+      "ar": "خَيط",
+      "tr": "khayt",
+      "en": "Thread",
+      "cat": "things",
+      "pl": "خيطان",
+      "pltr": "khi-tan",
+      "feriale": true
+    },
+    {
+      "ar": "طَبيب",
+      "tr": "ta-bib",
+      "en": "Doctor (formal word)",
+      "cat": "jobs",
+      "feriale": true
+    },
+    {
+      "ar": "كَنزة",
+      "tr": "kan-ze",
+      "en": "Sweater, jumper",
+      "cat": "things",
+      "feriale": true
+    },
+    {
+      "ar": "بَنطَلون",
+      "tr": "ban-ta-loun",
+      "en": "Trousers",
+      "cat": "things",
+      "feriale": true
+    },
+    {
+      "ar": "صُبّاط",
+      "tr": "sub-bat",
+      "en": "Shoe",
+      "cat": "things",
+      "feriale": true
+    },
+    {
+      "ar": "شُبّاك",
+      "tr": "shub-bek",
+      "en": "Window",
+      "cat": "things",
+      "feriale": true
+    },
+    {
+      "ar": "لَمّ / يلِمّ",
+      "tr": "lamm / ylimm",
+      "en": "To pick up, gather",
+      "cat": "verbs",
+      "feriale": true
+    },
+    {
+      "ar": "دولاب",
+      "tr": "dou-lab",
+      "en": "Wheel",
+      "cat": "traffic",
+      "pl": "دَواليب",
+      "pltr": "da-wa-lib",
+      "feriale": true
+    },
+    {
+      "ar": "دِركسيون",
+      "tr": "di-rik-si-yon",
+      "en": "Steering wheel",
+      "cat": "traffic",
+      "feriale": true
+    },
+    {
+      "ar": "جَلَدة",
+      "tr": "ja-la-de",
+      "en": "Patience, endurance",
+      "cat": "ideas",
+      "feriale": true
+    },
+    {
+      "ar": "شو إسم عيلتَك؟",
+      "tr": "shou ism 3ay-le-tak?",
+      "en": "What's your family name?",
+      "cat": "expressions",
+      "feriale": true
+    },
+    {
+      "ar": "مِن قَلبي بحِبَّك",
+      "tr": "min 2al-bi b7ib-bak",
+      "en": "I love you from the bottom of my heart",
+      "cat": "expressions",
+      "feriale": true
+    },
+    {
+      "ar": "عَيَّن / يعَيِّن",
+      "tr": "3ay-yan / y3ay-yin",
+      "en": "To appoint; to set (a date)",
+      "cat": "verbs",
+      "feriale": true
+    },
+    {
+      "ar": "كَبّ / يكِبّ",
+      "tr": "kabb / ykibb",
+      "en": "To throw away, to spill",
+      "cat": "verbs",
+      "feriale": true
+    },
+    {
+      "ar": "رْطوبة",
+      "tr": "rtou-be",
+      "en": "Humidity",
+      "cat": "weather",
+      "feriale": true
+    },
+    {
+      "ar": "بَلى",
+      "tr": "ba-la",
+      "en": "Yes (answering a negative question)",
+      "cat": "expressions",
+      "feriale": true
+    },
+    {
+      "ar": "كَمان",
+      "tr": "ka-men",
+      "en": "Also, too",
+      "cat": "expressions",
+      "feriale": true
+    },
+    {
+      "ar": "بَعدان",
+      "tr": "ba3-dan",
+      "en": "Afterwards, then",
+      "cat": "time",
+      "feriale": true
+    },
+    {
+      "ar": "مَع بَعض",
+      "tr": "ma3 ba3d",
+      "en": "Together",
+      "cat": "expressions",
+      "feriale": true
+    },
+    {
+      "ar": "اِستَعمَل / يِستَعمِل",
+      "tr": "sta3-mal / yis-ta3-mil",
+      "en": "To use",
+      "cat": "verbs",
+      "feriale": true
+    },
+    {
+      "ar": "كومبيوتر",
+      "tr": "kom-pyou-ter",
+      "en": "Computer",
+      "cat": "things",
+      "feriale": true
+    },
+    {
+      "ar": "مِيّة بالمِيّة",
+      "tr": "miy-ye bil-miy-ye",
+      "en": "One hundred percent",
+      "cat": "expressions",
+      "feriale": true
+    },
+    {
+      "ar": "خَطرة",
+      "tr": "khat-ra",
+      "en": "Once, one time",
+      "cat": "time",
+      "feriale": true
+    },
+    {
+      "ar": "لِعبة",
+      "tr": "li3-be",
+      "en": "Game",
+      "cat": "study",
+      "pl": "أَلعاب",
+      "pltr": "al-3ab",
+      "feriale": true
+    },
+    {
+      "ar": "مُؤَسَّسة",
+      "tr": "mu-2as-sa-se",
+      "en": "Institution, organisation",
+      "cat": "work",
+      "pl": "مُؤَسَّسات",
+      "pltr": "mu-2as-sa-sat",
+      "feriale": true
+    },
+    {
+      "ar": "سوري / سورِيّة",
+      "tr": "sou-ri / sou-riy-ye",
+      "en": "Syrian (m./f.)",
+      "cat": "people",
+      "feriale": true
     }
   ]
 }
