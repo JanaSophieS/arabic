@@ -322,6 +322,8 @@
   .backup .stale{color:var(--pom);font-weight:600}
 
   /* ---------- Browse: themes ---------- */
+  .review-scope{margin-bottom:14px}
+  .vcard .fresh.fer{background:#F3E6F7;color:#6B2C80}
   .chips.sub-chips{margin-top:10px;padding:10px;background:var(--paper-2);border-radius:14px;border:1px solid var(--line)}
   .chips.sub-chips .chip{font-size:12.5px;padding:6px 11px}
   .toolbar select{padding:11px 13px;border:1px solid var(--line-strong);border-radius:12px;background:var(--paper);
@@ -588,10 +590,13 @@ function sheetDate(s){
 }
 
 /* Topic pools shared by every practice mode.
-   Values: "all" · "t:<theme>" · "<cat>" · "s:<sheet n>" · "recent3" */
+   Values: "all" · "feriale" · "t:<theme>" · "<cat>" · "s:<sheet n>" · "recent3" */
+// Words marked "feriale": true in vocab.json come from Feriale's handwritten sheets.
+const FERIALE_LABEL="👩‍🏫 Feriale";
 function poolFor(v, base){
   base = base || VOCAB;
   if(!v || v==="all") return base;
+  if(v==="feriale") return base.filter(w=>w.feriale);
   if(v.startsWith("t:")){ const t=THEMES[v.slice(2)]; return t?base.filter(w=>t.cats.includes(w.cat)):base; }
   if(v.startsWith("s:")){ const n=+v.slice(2); return base.filter(w=>w.sheet===n); }
   if(v==="recent3"){ const min=LATEST.n-2; return base.filter(w=>w.sheet>=min); }
@@ -602,6 +607,8 @@ function topicOptionsHTML(base){
   const n=v=>poolFor(v,base).length;
   const opt=(v,label)=>{ const c=n(v); return c?`<option value="${v}">${label} (${c})</option>`:""; };
   let h=opt("all","Everything");
+  const fer=opt("feriale",FERIALE_LABEL+" (her sheets)");
+  if(fer) h+=`<optgroup label="Teacher">${fer}</optgroup>`;
   h+=`<optgroup label="Recent">`+opt("s:"+LATEST.n,"🆕 Latest sheet")+opt("recent3","Last 3 sheets")+`</optgroup>`;
   Object.entries(THEMES).forEach(([tk,t])=>{
     const inner=t.cats.map(c=>CATS[c]?opt(c,`${CATS[c].emoji} ${CATS[c].label}`):"").join("");
@@ -775,6 +782,8 @@ function buildChips(){
   };
   box.innerHTML="";
   box.appendChild(mk("🗂️ All",VOCAB.length,activeTheme==="all",()=>{activeTheme="all";activeCat=null;buildChips();renderGrid();}));
+  const ferN=poolFor("feriale").length;
+  if(ferN) box.appendChild(mk(FERIALE_LABEL,ferN,activeTheme==="feriale",()=>{activeTheme="feriale";activeCat=null;buildChips();renderGrid();}));
   box.appendChild(mk("🆕 Latest sheet",LATEST.words.length,activeTheme==="latest",()=>{activeTheme="latest";activeCat=null;buildChips();renderGrid();}));
   Object.entries(THEMES).forEach(([k,t])=>{
     const c=poolFor("t:"+k).length; if(!c) return;
@@ -791,7 +800,7 @@ function buildChips(){
 }
 function filtered(){
   const t=searchTerm.trim().toLowerCase();
-  let list = activeTheme==="latest" ? LATEST.words : activeTheme==="all" ? VOCAB : poolFor("t:"+activeTheme);
+  let list = activeTheme==="latest" ? LATEST.words : activeTheme==="all" ? VOCAB : activeTheme==="feriale" ? poolFor("feriale") : poolFor("t:"+activeTheme);
   if(activeCat) list=list.filter(w=>w.cat===activeCat);
   return list.filter(w=>{
     if(statusFilter!=="all" && statusOf(w.id)!==statusFilter) return false;
@@ -819,7 +828,7 @@ function renderGrid(){
       <div class="tr">${w.tr}</div>
       <div class="en">${w.en}</div>
       ${w.pl?`<div class="pl-line">plural: <span class="ar">${w.pl}</span> <span class="tr-inline">(${w.pltr})</span></div>`:""}
-      <div class="row"><span><span class="status ${st}">${stLabel}</span>${w.sheet===LATEST.n?` <span class="fresh">Latest sheet</span>`:""}</span></div>`;
+      <div class="row"><span><span class="status ${st}">${stLabel}</span>${w.sheet===LATEST.n?` <span class="fresh">Latest sheet</span>`:""}${w.feriale?` <span class="fresh fer">Feriale</span>`:""}</span></div>`;
     c.querySelector(".row").appendChild(speakerBtn(w.ar));
     frag.appendChild(c);
   });
@@ -1098,10 +1107,11 @@ function showMatchResult(){
 }
 
 /* ============================ REVIEW (SRS) ============================ */
-function srsBuckets(){
+function reviewPool(){ return ui.reviewScope==="feriale" ? poolFor("feriale") : VOCAB; }
+function srsBuckets(pool){
   const now=Date.now(),s=loadSRS();
   let neu=0,learning=0,mastered=0,due=0;
-  VOCAB.forEach(w=>{
+  (pool||VOCAB).forEach(w=>{
     const r=s[w.id];
     if(!r||r.seen===0){neu++;return;}
     if(r.box>=5)mastered++; else learning++;
@@ -1109,19 +1119,19 @@ function srsBuckets(){
   });
   return {neu,learning,mastered,due};
 }
-function dueWords(limit){
-  const now=Date.now(),s=loadSRS();
-  let due=VOCAB.filter(w=>{const r=s[w.id];return r&&r.seen>0&&(r.due||0)<=now&&r.box<5;})
+function dueWords(limit,pool){
+  const now=Date.now(),s=loadSRS(), P=pool||VOCAB;
+  let due=P.filter(w=>{const r=s[w.id];return r&&r.seen>0&&(r.due||0)<=now&&r.box<5;})
     .sort((a,b)=>(s[a.id].box-s[b.id].box)||(s[b.id].wrong-s[a.id].wrong));
   let list=due.slice(0,limit);
   if(list.length<limit){
     const seenIds=new Set(list.map(w=>w.id));
-    const fresh=shuffle(VOCAB.filter(w=>!seenIds.has(w.id) && (!s[w.id]||s[w.id].seen===0)));
+    const fresh=shuffle(P.filter(w=>!seenIds.has(w.id) && (!s[w.id]||s[w.id].seen===0)));
     list=list.concat(fresh.slice(0,limit-list.length));
   }
   if(list.length<limit){
     const seenIds=new Set(list.map(w=>w.id));
-    const weak=VOCAB.filter(w=>!seenIds.has(w.id)&&s[w.id]&&s[w.id].box<5)
+    const weak=P.filter(w=>!seenIds.has(w.id)&&s[w.id]&&s[w.id].box<5)
       .sort((a,b)=>s[a.id].box-s[b.id].box);
     list=list.concat(weak.slice(0,limit-list.length));
   }
@@ -1130,9 +1140,15 @@ function dueWords(limit){
 function renderReviewDash(){
   const host=$("#review-body");host.hidden=false;
   $("#review-run").hidden=true;$("#review-result").hidden=true;
-  const b=srsBuckets();
+  const ferN=poolFor("feriale").length;
+  if(!ferN) ui.reviewScope="all";
+  const b=srsBuckets(reviewPool());
   const reviewable = b.due>0 ? b.due : (b.neu+b.learning>0 ? Math.min(10,b.neu+b.learning) : 0);
   host.innerHTML=`
+    ${ferN?`<div class="chips review-scope" role="group" aria-label="Which words to review">
+      <button class="chip" data-scope="all" aria-pressed="${ui.reviewScope!=="feriale"}">🗂️ All words</button>
+      <button class="chip" data-scope="feriale" aria-pressed="${ui.reviewScope==="feriale"}">${FERIALE_LABEL} only <span class="ct">${ferN}</span></button>
+    </div>`:""}
     <div class="dash">
       <div class="stat due"><div class="n">${b.due}</div><div class="l">Due now</div></div>
       <div class="stat learning"><div class="n">${b.learning}</div><div class="l">Learning</div></div>
@@ -1149,6 +1165,7 @@ function renderReviewDash(){
       <button class="btn primary lg" id="start-review" ${reviewable?"":"disabled"}>${b.due>0?"Start review":"Practise ahead"}</button>
       ${!storageOK?'<div class="mini-note">Heads-up: this device is blocking local storage (often private-browsing mode), so progress will reset when you close the tab. Open the saved file normally to keep your history.</div>':'<div class="mini-note">Progress is saved on this device. <button class="link-btn" id="reset-srs">Reset all progress</button></div>'}
     </div>`;
+  $$(".review-scope .chip",host).forEach(c=>c.addEventListener("click",()=>{ui.reviewScope=c.dataset.scope;saveUI();renderReviewDash();}));
   const sb=$("#start-review");
   if(sb && reviewable) sb.addEventListener("click",()=>startReview(reviewable));
   const rs=$("#reset-srs");
@@ -1160,7 +1177,7 @@ function renderReviewDash(){
 }
 const reviewSession={q:[],i:0,score:0,misses:[]};
 function startReview(limit){
-  const words=dueWords(limit);
+  const words=dueWords(limit,reviewPool());
   reviewSession.q=words.map(w=>makeQuestion(w,"mixed"));
   reviewSession.i=0;reviewSession.score=0;reviewSession.misses=[];
   $("#review-body").hidden=true;$("#review-result").hidden=true;$("#review-run").hidden=false;
