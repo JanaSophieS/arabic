@@ -308,6 +308,11 @@
       "start": 1251,
       "date": "2026-12-13",
       "note": "Feriale's sheets"
+    },
+    {
+      "start": 1301,
+      "date": "2026-12-15",
+      "note": "Feriale's sheets"
     }
   ],
   "words": [
@@ -3943,7 +3948,8 @@
       "ar": "صَعِب",
       "tr": "sa-3ib",
       "en": "Difficult",
-      "cat": "adj"
+      "cat": "adj",
+      "feriale": true
     },
     {
       "ar": "واسِع",
@@ -5890,7 +5896,8 @@
       "en": "Decision",
       "cat": "ideas",
       "pl": "قَرارات",
-      "pltr": "2a-ra-rat"
+      "pltr": "2a-ra-rat",
+      "feriale": true
     },
     {
       "ar": "الشَّرق الأَوسَط",
@@ -9017,6 +9024,80 @@
       "tr": "sou-ri / sou-riy-ye",
       "en": "Syrian (m./f.)",
       "cat": "people",
+      "feriale": true
+    },
+    {
+      "ar": "إنفَجَر / يِنفِجِر",
+      "tr": "in-fa-jar / yin-fi-jir",
+      "en": "To explode",
+      "cat": "verbs",
+      "feriale": true
+    },
+    {
+      "ar": "إنفِجار",
+      "tr": "in-fi-jar",
+      "en": "Explosion",
+      "cat": "society",
+      "pl": "إنفِجارات",
+      "pltr": "in-fi-ja-rat",
+      "feriale": true
+    },
+    {
+      "ar": "بيتحَمَّل مَسؤولِيّة",
+      "tr": "byit-ham-mal mas-2ou-liy-ye",
+      "en": "He takes responsibility",
+      "cat": "expressions",
+      "feriale": true
+    },
+    {
+      "ar": "عَنيد / عَنيدة",
+      "tr": "3a-nid / 3a-ni-de",
+      "en": "Stubborn (m./f.)",
+      "cat": "adj",
+      "feriale": true
+    },
+    {
+      "ar": "الوَضع كتير صَعب",
+      "tr": "il-wad3 ktir sa3b",
+      "en": "The situation is very difficult",
+      "cat": "expressions",
+      "feriale": true
+    },
+    {
+      "ar": "إختيار",
+      "tr": "ikh-ti-yar",
+      "en": "Choice",
+      "cat": "ideas",
+      "pl": "إختيارات",
+      "pltr": "ikh-ti-ya-rat",
+      "feriale": true
+    },
+    {
+      "ar": "بِستَحي",
+      "tr": "bis-ta-hi",
+      "en": "I'm shy, I feel embarrassed",
+      "cat": "expressions",
+      "feriale": true
+    },
+    {
+      "ar": "وِجهة نَظَر",
+      "tr": "wij-het na-zar",
+      "en": "Point of view",
+      "cat": "ideas",
+      "feriale": true
+    },
+    {
+      "ar": "عَلى شَرط",
+      "tr": "3a-la shart",
+      "en": "On condition that",
+      "cat": "expressions",
+      "feriale": true
+    },
+    {
+      "ar": "بشوف",
+      "tr": "bshouf",
+      "en": "I'll see",
+      "cat": "expressions",
       "feriale": true
     }
   ]
